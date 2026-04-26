@@ -1,0 +1,15 @@
+id,category_id,name,slug
+1,1,Свежие овощи,svezhie-ovoshchi
+2,1,Свежие фрукты,svezhie-frukty
+3,1,Зелень,zelen
+4,2,Молоко и кисломолочные продукты,moloko-i-kislomolochnye-produkty
+5,2,Сыры,syry
+6,2,Сливочное масло,slivochnoe-maslo
+7,3,Крупы,krupy
+8,3,Макароны,makarony
+9,3,Мука и сахар,muka-i-sahar
+10,4,Безалкогольные напитки,bezalkogolnye-napitki
+11,4,Чай,chay
+12,4,Кофе,kofe
+13,5,Замороженные овощи и ягоды,zamorozhennye-ovoshchi-i-yagody
+14,5,Замороженные полуфабрикаты,zamorozhennye-polufabrikaty

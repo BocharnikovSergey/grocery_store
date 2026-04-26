@@ -1,0 +1,42 @@
+id,subcategory_id,name,price,slug
+1,1,Картофель,35.50,kartofel
+2,1,Морковь,45.00,morkov
+3,1,Огурцы,80.00,ogurtsy
+4,2,Яблоки,95.00,yabloki
+5,2,Бананы,120.00,banany
+6,2,Апельсины,85.00,apelsiny
+7,3,Укроп,25.00,ukrop
+8,3,Петрушка,22.00,petrushka
+9,3,Зелёный лук,18.00,zelenyy-luk
+10,4,Молоко пастеризованное,85.00,moloko-pasterizovannoe
+11,4,Кефир,75.00,kefir
+12,4,Йогурт натуральный,65.00,yogurt-naturalnyy
+13,5,Российский сыр,450.00,rossiyskiy-syr
+14,5,Плавленый сыр,180.00,plavlenyy-syr
+15,5,Творожный сыр,220.00,tvorozhnyy-syr
+16,6,Сливочное масло 82 %,210.00,slivochnoe-maslo-82
+17,6,Топлёное масло,240.00,toplenoe-maslo
+18,7,Рис длиннозёрный,120.00,ris-dlinnozernyy
+19,7,Гречка,95.00,grechka
+20,7,Овсянка,80.00,ovsyanka
+21,8,Спагетти,110.00,spagetti
+22,8,Рожки,90.00,rozhki
+23,8,Перья,95.00,perya
+24,9,Пшеничная мука высшего сорта,85.00,pshenichnaya-muka-vysshego-sorta
+25,9,Сахар‑песок,65.00,sahar-pesok
+26,9,Сахар рафинированный,75.00,sahar-rafinirovannyy
+27,10,Минеральная вода негазированная,40.00,mineralnaya-voda-negazirovannaya
+28,10,Апельсиновый сок,90.00,apelsinovyy-sok
+29,10,Лимонад,60.00,limonad
+30,11,Чёрный чай,250.00,chernyy-chay
+31,11,Зелёный чай,280.00,zelenyy-chay
+32,11,Травяной чай,320.00,travyanoy-chay
+33,12,Растворимый кофе,450.00,rastvorimyy-kofe
+34,12,Молотый кофе,850.00,molotyy-kofe
+35,12,Капсулы для кофемашин,650.00,kapsuly-dlya-kofemashin
+36,13,Овощная смесь «Мексиканская»,220.00,ovoshchnaya-smes-meksikanskaya
+37,13,Брокколи,180.00,brokkoli
+38,13,Клубника,350.00,klubnika
+39,14,Пельмени,320.00,pelmeni
+40,14,Вареники с вишней,280.00,vareniki-s-vishney
+41,14,Блинчики с мясом,310.00,blinchiki-s-myasom

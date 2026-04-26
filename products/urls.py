@@ -1,0 +1,15 @@
+from django.urls import include, path
+from rest_framework.routers import DefaultRouter
+
+from .views import CategoryViewSet, ProductViewSet, ShoppingCartViewSet
+
+
+router = DefaultRouter()
+router.register('category', CategoryViewSet, basename='category')
+router.register('product', ProductViewSet, basename='product')
+router.register('shoppingcart', ShoppingCartViewSet, basename='shoppingcart')
+
+
+urlpatterns = [
+    path('api/', include(router.urls)),
+]
